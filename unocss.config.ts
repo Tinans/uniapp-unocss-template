@@ -18,6 +18,7 @@ const presets: Preset[] = []
 if (isMp) {
     presets.push(presetApplet(), presetRemRpx(), presetWeapp())
     transformers.push(
+        transformerClass(),
         transformerAttributify({ ignoreAttributes: ['block', 'fixed'], prefixedOnly: true, prefix: 'uni-unocss' })
     )
 } else {
@@ -55,7 +56,7 @@ export default defineConfig({
             'flex-col-center': 'flex-center flex-col'
         }
     ],
-    transformers: [transformerClass(), transformerDirectives(), transformerVariantGroup(), ...transformers],
+    transformers: [transformerDirectives(), transformerVariantGroup(), ...transformers],
     theme: {
         preflightRoot: isMp ? ['page,::before,::after'] : undefined
     },

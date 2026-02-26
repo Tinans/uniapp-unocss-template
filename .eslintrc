@@ -4,9 +4,11 @@
         "prettier"
     ],
     "plugins": [
-        "prettier"
+        "prettier",
+        "@unocss"
     ],
     "rules": {
+        "@unocss/order": "error",
         "prettier/prettier": [
             "error",
             {

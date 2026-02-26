@@ -13,7 +13,7 @@ export default defineConfig(({ mode }: ConfigEnv): UserConfig => {
     return {
         base: env.VITE_PUBLIC_PATH,
         plugins: [
-            Uni(),
+            Uni.default ? Uni.default() : Uni(),
             UnoCSS(),
             AutoImport({
                 imports: ['vue', 'uni-app', 'pinia'],

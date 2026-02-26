@@ -1,8 +1,8 @@
 <template>
     <view class="screen-full flex-col-center">
-        <image class="w-200rpx h-200rpx mx-auto mb-50rpx" src="/static/logo.png" />
-        <view class="w-full flex-center mb-[25rpx]">
-            <text class="w-[500rpx] fs-32 fw-700 text-center" @click="onClick">{{ title }}</text>
+        <image class="mx-auto mb-50rpx h-200rpx w-200rpx" src="/static/logo.png" />
+        <view class="mb-[25rpx] w-full flex-center">
+            <text class="w-[500rpx] text-center fw-700 fs-32" @click="onClick">{{ title }}</text>
         </view>
     </view>
 </template>
