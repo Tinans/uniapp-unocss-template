@@ -1,0 +1,42 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "useDefineForClassFields": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "strict": false,
+        "jsx": "preserve",
+        "sourceMap": true,
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "baseUrl": "./",
+        "paths": {
+            "@/*": ["src/*"],
+            "@components/*": ["src/components/*"],
+            "~@/static/*": ["src/static/*"]
+        },
+        "lib": ["esnext", "dom"],
+        "types": [
+            "@dcloudio/types",
+            "miniprogram-api-typings",
+            "mini-types",
+            "@uni-helper/uni-app-types",
+            "@uni-helper/uni-types",
+            "@uni-helper/uni-ui-types",
+            "@uni-helper/uni-cloud-types",
+        ]
+    },
+    "vueCompilerOptions": {
+        "plugins": ["@uni-helper/uni-types/volar-plugin", "@uni-helper/uni-app-types/volar-plugin"]
+    },
+    "include": [
+        "src/**/*.ts",
+        "src/**/*.d.ts",
+        "src/**/*.tsx",
+        "src/**/*.vue",
+        "src/typings/*.d.ts",
+        "src/typings/*.ts"
+    ],
+    "exclude": ["node_modules"]
+}

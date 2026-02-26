@@ -1,0 +1,64 @@
+{
+    "extends": [
+        "@antfu",
+        "prettier"
+    ],
+    "plugins": [
+        "prettier"
+    ],
+    "rules": {
+        "prettier/prettier": [
+            "error",
+            {
+                "semi": false,
+                "tabWidth": 4,
+                "vueIndentScriptAndStyle": true,
+                "singleQuote": true,
+                "trailingComma": "none",
+                "printWidth": 120,
+                "endOfLine": "auto",
+                "quoteProps": "as-needed",
+                "bracketSpacing": true,
+                "arrowParens": "always",
+                "requirePragma": false,
+                "insertPragma": false,
+                "embeddedLanguageFormatting": "auto",
+                "proseWrap": "never",
+                "htmlWhitespaceSensitivity": "strict"
+            }
+        ],
+        "jsonc/indent": [
+            "error",
+            4,
+            {}
+        ],
+        "antfu/if-newline": "off",
+        "@typescript-eslint/ban-ts-comment": "off",
+        "@typescript-eslint/ban-ts-ignore": "off",
+        "eslint-comments/no-unlimited-disable": "off",
+        "arrow-body-style": "off",
+        "prefer-arrow-callback": "off",
+        "no-console": "off",
+        "import/newline-after-import": ["error", { "count": 1 }],
+        "vue/component-tags-order": [
+            "error",
+            {
+                "order": [
+                    [
+                        "template",
+                        "script",
+                        "style"
+                    ]
+                ]
+            }
+        ]
+    },
+    "globals": {
+        "uni": true,
+        "wx": true,
+        "WechatMiniprogram": true,
+        "getCurrentPages": true,
+        "UniApp": true,
+        "UniHelper": true
+    }
+}

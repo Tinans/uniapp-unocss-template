@@ -1,0 +1,17 @@
+{
+    "printWidth": 120,
+    "semi": false,
+    "tabWidth": 4,
+    "vueIndentScriptAndStyle": true,
+    "singleQuote": true,
+    "trailingComma": "none",
+    "quoteProps": "as-needed",
+    "bracketSpacing": true,
+    "arrowParens": "always",
+    "requirePragma": false,
+    "insertPragma": false,
+    "embeddedLanguageFormatting": "auto",
+    "proseWrap": "never",
+    "htmlWhitespaceSensitivity": "strict",
+    "endOfLine": "auto"
+}

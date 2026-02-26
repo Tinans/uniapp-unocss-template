@@ -1,0 +1,12 @@
+/dist/*
+.local
+.vscode
+.output.js
+unocss.config.ts
+commitlint.config.js
+/node_modules/**
+
+**/*.svg
+**/*.sh
+
+/public/*
